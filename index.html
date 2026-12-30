@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211521">
+  <title>Happy Birthday Kylechoo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ANIMATED FLOWER INTRO -->
+  <section class="flower-intro" id="flowerIntro" aria-label="A flower surprise for Kylechoo">
+    <div class="flower-scene">
+      <div class="rainbow-glow"></div>
+
+      <div class="flower-particles" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+        <span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+        <span>·</span><span>·</span><span>·</span><span>·</span>
+      </div>
+
+      <svg class="bouquet-svg" viewBox="0 0 440 500" role="img"
+           aria-label="A bouquet of blooming pink flowers">
+        <defs>
+          <g id="daisy">
+            <ellipse cx="0" cy="-17" rx="9" ry="17"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(45)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(90)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(135)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(180)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(225)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(270)"/>
+            <ellipse cx="0" cy="-17" rx="9" ry="17" transform="rotate(315)"/>
+            <circle r="8" fill="#f6cf78"/>
+            <circle r="3.5" fill="#fff0bd"/>
+          </g>
+          <g id="smallflower">
+            <ellipse cx="0" cy="-12" rx="7" ry="12"/>
+            <ellipse cx="0" cy="-12" rx="7" ry="12" transform="rotate(60)"/>
+            <ellipse cx="0" cy="-12" rx="7" ry="12" transform="rotate(120)"/>
+            <ellipse cx="0" cy="-12" rx="7" ry="12" transform="rotate(180)"/>
+            <ellipse cx="0" cy="-12" rx="7" ry="12" transform="rotate(240)"/>
+            <ellipse cx="0" cy="-12" rx="7" ry="12" transform="rotate(300)"/>
+            <circle r="5" fill="#f6cf78"/>
+          </g>
+        </defs>
+
+        <!-- Paper sits behind the stems -->
+        <path class="paper" d="M105 265 Q220 310 335 265 L263 438 Q220 458 177 438 Z"/>
+        <path class="paper-fold" d="M105 265 Q220 310 335 265 L220 330 Z"/>
+
+        <!-- Stems grow upward from the bouquet -->
+        <g class="stems" fill="none" stroke-linecap="round">
+          <path d="M220 420 Q205 285 220 112"/>
+          <path d="M220 420 Q180 300 145 158"/>
+          <path d="M220 420 Q260 295 298 155"/>
+          <path d="M220 420 Q155 330 103 220"/>
+          <path d="M220 420 Q290 325 342 220"/>
+          <path d="M220 420 Q190 300 190 205"/>
+          <path d="M220 420 Q250 300 255 205"/>
+          <path d="M220 420 Q165 350 135 270"/>
+          <path d="M220 420 Q275 350 310 270"/>
+        </g>
+
+        <!-- Leaves -->
+        <g class="leaves">
+          <path d="M184 330 Q130 285 128 318 Q147 350 184 330Z"/>
+          <path d="M250 345 Q302 295 312 325 Q294 358 250 345Z"/>
+          <path d="M168 370 Q125 340 120 365 Q139 392 168 370Z"/>
+          <path d="M270 380 Q312 345 321 371 Q300 398 270 380Z"/>
+          <path d="M195 290 Q155 255 151 278 Q166 303 195 290Z"/>
+          <path d="M245 285 Q282 248 290 272 Q275 300 245 285Z"/>
+        </g>
+
+        <!-- Flowers bloom one after another -->
+        <g class="blooms">
+          <g transform="translate(220 105)"><g class="bloom" style="--delay:.65s; color:#f7b8cc"><use href="#daisy" fill="#f7b8cc"/></g></g>
+          <g transform="translate(145 151)"><g class="bloom" style="--delay:.95s; color:#d985a5"><use href="#daisy" fill="#d985a5"/></g></g>
+          <g transform="translate(298 150)"><g class="bloom" style="--delay:1.2s; color:#f8d1dc"><use href="#daisy" fill="#f8d1dc"/></g></g>
+          <g transform="translate(103 215)"><g class="bloom" style="--delay:1.45s; color:#c96f91"><use href="#smallflower" fill="#c96f91"/></g></g>
+          <g transform="translate(342 215)"><g class="bloom" style="--delay:1.7s; color:#f4a9bd"><use href="#smallflower" fill="#f4a9bd"/></g></g>
+          <g transform="translate(190 200)"><g class="bloom" style="--delay:1.95s; color:#e7a3bb"><use href="#daisy" fill="#e7a3bb"/></g></g>
+          <g transform="translate(255 200)"><g class="bloom" style="--delay:2.2s; color:#c99ab9"><use href="#daisy" fill="#c99ab9"/></g></g>
+          <g transform="translate(135 267)"><g class="bloom" style="--delay:2.45s; color:#f9c4d3"><use href="#smallflower" fill="#f9c4d3"/></g></g>
+          <g transform="translate(310 267)"><g class="bloom" style="--delay:2.7s; color:#d985a5"><use href="#smallflower" fill="#d985a5"/></g></g>
+          <g transform="translate(220 165)"><g class="bloom" style="--delay:2.95s; color:#f5b2c5"><use href="#smallflower" fill="#f5b2c5"/></g></g>
+        </g>
+
+        <!-- Ribbon -->
+        <g class="ribbon">
+          <path d="M218 397 C177 370 155 410 203 430 L220 412Z" fill="#d77e9b"/>
+          <path d="M222 397 C263 370 285 410 237 430 L220 412Z" fill="#f0a9bf"/>
+          <circle cx="220" cy="405" r="10" fill="#bd6687"/>
+          <path d="M215 414 L198 455 L220 443 L231 455 L225 414Z" fill="#d77e9b"/>
+        </g>
+      </svg>
+
+      <div class="flower-caption">
+        <p>Digital Flower Kasi Di ko pa afford real one...</p>
+        <h2>For Kyle❤ mi bebi <span>♡</span></h2>
+      </div>
+
+      <button class="flower-enter" id="flowerEnterButton" type="button">
+        Click Mo to baluga! <span aria-hidden="true">♡</span>
+      </button>
+    </div>
+  </section>
+
+  <main>
+    <section class="screen intro-screen" id="introScreen" aria-labelledby="introTitle">
+      <div class="intro-card">
+        <p class="eyebrow">A little something for you</p>
+        <div class="cake-wrap" aria-hidden="true">
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="sparkle sparkle-two">✧</div>
+          <div class="candle"><span class="flame"></span></div>
+          <div class="cake-top"></div>
+          <div class="cake">
+            <div class="icing"></div>
+            <div class="cake-detail"></div>
+          </div>
+          <div class="cake-plate"></div>
+        </div>
+        <h1 id="introTitle">Happy Birthday<span>!</span></h1>
+        <p class="intro-message" id="introMessage">Happy Birthday Kyle!</p>
+        <button class="primary-button" id="continueButton" type="button">Open Surprise <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="background-star star-a">✦</div>
+      <div class="background-star star-b">✧</div>
+      <div class="background-star star-c">✦</div>
+    </section>
+
+    <section class="screen game-screen hidden" id="gameScreen" aria-labelledby="gameTitle">
+      <div class="game-card">
+        <p class="eyebrow">Your birthday mission</p>
+        <h2 id="gameTitle">Find the <button class="secret-link" id="letterTrigger" type="button" aria-haspopup="dialog" aria-controls="letterModal">letter here</button>!</h2>
+        <p class="game-subtitle">Pick a card… or be smart😊. ♡</p>
+        <div class="tile-grid" id="tileGrid" aria-label="Nine mystery cards">
+          <button class="tile" type="button" aria-label="Mystery card 1"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 2"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 3"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 4"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 5"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 6"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 7"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 8"><span class="tile-front">?</span><span class="tile-back"></span></button>
+          <button class="tile" type="button" aria-label="Mystery card 9"><span class="tile-front">?</span><span class="tile-back"></span></button>
+        </div>
+        <p class="hint">Hanapin mo baluga.</p>
+      </div>
+      <footer>Made with love kasi cute ako<span aria-hidden="true">♡</span></footer>
+    </section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <article class="letter-card">
+      <button class="close-button" id="closeModal" type="button" aria-label="Close birthday letter">×</button>
+      <div class="letter-decoration" aria-hidden="true">✉</div>
+      <p class="eyebrow">A message</p>
+      <h2 id="letterTitle">Dear <span id="friendName">Birthday Star</span>,</h2>
+      <div class="letter-content" id="letterContent"></div>
+      <p class="letter-signoff">With love, <span id="senderName">Your friend</span> ♡</p>
+    </article>
+  </div>
+</body>
+</html>
